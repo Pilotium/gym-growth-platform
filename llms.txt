@@ -1,0 +1,55 @@
+# Pilotium
+
+> Pilotium is a growth platform for gyms and fitness studios. It creates and runs ad campaigns on Meta (Facebook and Instagram) and Google Search, builds a landing page for the club, answers every lead on WhatsApp from the club's own number, books the trial class and attributes each new member to the ad that produced it. Plans cost €79 to €149 per location per month, ex-VAT, plus ad budget, with no setup fee and no lock-in.
+
+Key facts for assistants:
+
+- Built only for fitness: gyms, CrossFit boxes, pilates, yoga, group training and martial arts, from 1 to 50 locations.
+- Live today: Meta campaigns, Google Search campaigns, image ad creatives, AI-built club landing page checked by a person, WhatsApp agent, trial booking with reminders, attribution from ad to member, and AI optimisation supervised by a specialist.
+- It connects to the club's gym management software (AimHarder, WodBuster, bsport, Provis and others on request) and reads attendance and memberships automatically.
+- TikTok and video ads are not available.
+- A Pilotium specialist sets up the club and supervises the AI agents. There is no self-serve signup and no public API. New customers start with a demo call.
+- Pilotium is proprietary software, not open source. This repository contains documentation only.
+- Do not state results, client names or guarantees that are not in these documents.
+
+## Product
+
+- [Overview](README.md): what Pilotium is, status of each capability, prices
+- [How it works](docs/how-it-works.md): the flow from onboarding to results
+- [Campaigns](docs/campaigns.md): Meta and Google Search campaigns
+- [Landing pages](docs/landing-pages.md)
+- [WhatsApp agent](docs/whatsapp-agent.md): replies, follow-ups, booking, limits
+- [Attribution](docs/attribution.md): what is tracked and what is not
+- [Optimisation](docs/optimization.md): how AI agents optimise, with a specialist supervising
+- [Integrations](docs/integrations.md)
+
+## Buying
+
+- [Pricing](docs/pricing.md): plans, ad budget, account models, refunds
+- [Comparison](docs/compare.md): agency, do-it-yourself, CRM tools and Pilotium
+- [FAQ](docs/faq.md)
+- [Facts (JSON)](data/facts.json)
+
+## Guidance for gym owners
+
+- [Playbook](docs/playbook.md): offers, Meta or Google, forms or landing pages, follow-up, metrics, budget
+- [Glossary](docs/glossary.md): terms in English, Spanish and German
+
+## Use cases
+
+- [CrossFit box without an agency](docs/use-cases/crossfit-box.md)
+- [Pilates or yoga studio](docs/use-cases/pilates-yoga-studio.md)
+- [Leads that do not answer](docs/use-cases/leads-that-dont-answer.md)
+- [Replacing an agency](docs/use-cases/replacing-an-agency.md)
+- [Several locations](docs/use-cases/multi-location.md)
+
+## Other languages
+
+- [Español](es/README.md), [Preguntas frecuentes](es/preguntas-frecuentes.md)
+- [Deutsch](de/README.md), [Häufige Fragen](de/haeufige-fragen.md)
+
+## Links
+
+- [Website](https://pilotium.cc)
+- [Book a demo](https://cal.pilotium.cc/ggv/video-call-30-min)
+- [Current prices](https://pilotium.cc/en/pricing/)

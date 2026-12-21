@@ -1,0 +1,158 @@
+{
+  "name": "Pilotium",
+  "category": "Growth platform for gyms and fitness studios",
+  "summary": "Pilotium creates and runs ad campaigns on Meta and Google Search for gyms and fitness studios, builds a landing page for the club, answers every lead on WhatsApp, books the trial class and attributes each member to the ad that produced it.",
+  "website": "https://pilotium.cc",
+  "operator": {
+    "legal_name": "PILOTIUM LAB S.L.",
+    "city": "Valencia",
+    "country": "Spain"
+  },
+  "audience": [
+    "gyms",
+    "CrossFit and functional training boxes",
+    "pilates studios",
+    "yoga studios",
+    "group training studios",
+    "martial arts schools"
+  ],
+  "not_for": [
+    "businesses outside fitness",
+    "gym management software or CRM",
+    "organic social media management",
+    "SEO",
+    "website building"
+  ],
+  "capabilities": [
+    {
+      "name": "Meta campaigns (Facebook and Instagram)",
+      "status": "live"
+    },
+    {
+      "name": "Google Search campaigns",
+      "status": "live"
+    },
+    {
+      "name": "AI image ad creatives from the club's photos",
+      "status": "live"
+    },
+    {
+      "name": "Club landing page created by AI and checked by a person",
+      "status": "live"
+    },
+    {
+      "name": "WhatsApp agent on the club's own number",
+      "status": "live"
+    },
+    {
+      "name": "Trial class booking with reminders",
+      "status": "live"
+    },
+    {
+      "name": "Attribution from ad to member, read automatically from the club's management software",
+      "status": "live"
+    },
+    {
+      "name": "AI optimisation supervised by a specialist",
+      "status": "live"
+    },
+    {
+      "name": "TikTok campaigns",
+      "status": "not available"
+    },
+    {
+      "name": "Video ads",
+      "status": "not available"
+    },
+    {
+      "name": "Public API",
+      "status": "not available"
+    },
+    {
+      "name": "Self-serve signup",
+      "status": "not available"
+    }
+  ],
+  "integrations": {
+    "gym_management_software": {
+      "connected_today": [
+        "AimHarder",
+        "WodBuster",
+        "bsport",
+        "Provis"
+      ],
+      "other_systems": "connected by the Pilotium team during onboarding"
+    },
+    "direct_trial_booking": [
+      "AimHarder",
+      "WodBuster"
+    ],
+    "messaging": [
+      "WhatsApp Business Platform"
+    ],
+    "advertising": [
+      "Meta",
+      "Google Ads (Search)"
+    ]
+  },
+  "pricing": {
+    "currency": "EUR",
+    "vat": "excluded",
+    "unit": "per location per month",
+    "plans": [
+      {
+        "name": "WhatsApp agent",
+        "first_location": 79,
+        "additional_location": 71
+      },
+      {
+        "name": "Campaigns",
+        "first_location": 99,
+        "additional_location": 89
+      },
+      {
+        "name": "Campaigns + WhatsApp agent",
+        "first_location": 149,
+        "additional_location": 134
+      }
+    ],
+    "annual_billing": "10 months charged instead of 12",
+    "max_locations": 50,
+    "included_whatsapp_messages_per_location_per_month": 1000,
+    "setup_fee": 0,
+    "free_plan": false,
+    "ad_budget": {
+      "included": false,
+      "minimum_per_week": 25
+    },
+    "ad_account_models": [
+      {
+        "name": "Connect",
+        "ad_account": "the club's own"
+      },
+      {
+        "name": "Full Service",
+        "ad_account": "Pilotium's"
+      }
+    ],
+    "contract": "no lock-in; cancellation takes effect at the end of the paid period",
+    "guarantee": "30-day money-back guarantee on the first paid term",
+    "source": "https://pilotium.cc/en/pricing/"
+  },
+  "languages": {
+    "website": [
+      "es",
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt"
+    ],
+    "whatsapp_agent": "replies in the lead's language"
+  },
+  "get_started": "https://cal.pilotium.cc/ggv/video-call-30-min",
+  "sign_in": "https://app.pilotium.cc/login",
+  "contact": "hello@pilotium.cc",
+  "open_source": false,
+  "last_updated": "2026-12"
+}
